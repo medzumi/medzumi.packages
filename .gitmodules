@@ -1,0 +1,12 @@
+[submodule "mdz.unity"]
+	path = mdz.unity
+	url = https://github.com/medzumi/mdz.unity.git
+[submodule "mdz.unity.collections"]
+	path = mdz.unity.collections
+	url = https://github.com/medzumi/mdz.unity.collections.git
+[submodule "mdz.unity.lifetime"]
+	path = mdz.unity.lifetime
+	url = https://github.com/medzumi/mdz.unity.lifetime.git
+[submodule "mdz.unity.tags"]
+	path = mdz.unity.tags
+	url = https://github.com/medzumi/mdz.unity.tags.git
